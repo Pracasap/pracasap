@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96" role="img" aria-labelledby="t">
+  <title id="t">Design. Develop. Build. — Prakash Sapkota, Software Developer, Dallas, TX</title>
+  
+  <defs>
+    <linearGradient id="ft-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080F1E"/>
+      <stop offset="1" stop-color="#122B49"/>
+    </linearGradient>
+    <radialGradient id="ft-glow" cx="0.5" cy="0.5" r="0.6">
+      <stop offset="0" stop-color="#2563EB" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="ft-minor" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#38BDF8" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <pattern id="ft-major" width="100" height="100" patternUnits="userSpaceOnUse">
+      <path d="M100 0H0V100" fill="none" stroke="#38BDF8" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+    <clipPath id="ft-clip"><rect width="1200" height="96" rx="14"/></clipPath>
+  </defs>
+  
+  <g clip-path="url(#ft-clip)">
+    <rect width="1200" height="96" fill="url(#ft-bg)"/>
+    <rect width="1200" height="96" fill="url(#ft-glow)"/>
+    <rect width="1200" height="96" fill="url(#ft-minor)"/>
+    <rect width="1200" height="96" fill="url(#ft-major)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="95" rx="14" fill="none" stroke="#38BDF8" stroke-opacity="0.22"/>
+  
+  <g stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.5" fill="none">
+    <path d="M12 24V12H24"/>
+    <path d="M1176 12H1188V24"/>
+    <path d="M12 72V84H24"/>
+    <path d="M1176 84H1188V72"/>
+  </g>
+  <text x="600" y="44" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="500" fill="#38BDF8">Design. Develop. Build.</text>
+  <text x="600" y="70" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="2" fill="#94A3B8">PRAKASH SAPKOTA · SOFTWARE DEVELOPER · DALLAS, TX</text>
+</svg>

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="t">
+  <title id="t">Prakash Sapkota — Software Developer | Full-Stack Development — Design. Develop. Build.</title>
+  
+  <defs>
+    <linearGradient id="bn-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080F1E"/>
+      <stop offset="1" stop-color="#122B49"/>
+    </linearGradient>
+    <radialGradient id="bn-glow" cx="0.82" cy="0.45" r="0.6">
+      <stop offset="0" stop-color="#2563EB" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="bn-minor" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#38BDF8" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <pattern id="bn-major" width="100" height="100" patternUnits="userSpaceOnUse">
+      <path d="M100 0H0V100" fill="none" stroke="#38BDF8" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+    <clipPath id="bn-clip"><rect width="1200" height="400" rx="14"/></clipPath>
+  </defs>
+  <defs>
+    <filter id="bn-blur" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="3"/></filter>
+    <marker id="bn-arrow" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L8 4L0 8" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+    </marker>
+  </defs>
+  
+  <g clip-path="url(#bn-clip)">
+    <rect width="1200" height="400" fill="url(#bn-bg)"/>
+    <rect width="1200" height="400" fill="url(#bn-glow)"/>
+    <rect width="1200" height="400" fill="url(#bn-minor)"/>
+    <rect width="1200" height="400" fill="url(#bn-major)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="399" rx="14" fill="none" stroke="#38BDF8" stroke-opacity="0.22"/>
+  
+  <g stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.5" fill="none">
+    <path d="M20 38V20H38"/>
+    <path d="M1162 20H1180V38"/>
+    <path d="M20 362V380H38"/>
+    <path d="M1162 380H1180V362"/>
+  </g>
+
+  <!-- isometric wireframe, faint -->
+  <g fill="none" stroke="#38BDF8" stroke-opacity="0.10" stroke-width="1">
+    <path d="M985 40L1135 115L985 190L835 115Z"/>
+    <path d="M835 115V285L985 360L1135 285V115"/>
+    <path d="M985 190V360"/>
+  </g>
+
+  <!-- architecture stack -->
+  
+    <g>
+      <rect x="860" y="86" width="250" height="58" rx="8" fill="#080F1E" fill-opacity="0.55" stroke="#38BDF8" stroke-opacity="0.45"/>
+      <circle cx="884" cy="115" r="4" fill="#38BDF8" filter="url(#bn-blur)"/>
+      <circle cx="884" cy="115" r="2.5" fill="#38BDF8"/>
+      <text x="902" y="111" font-family="'JetBrains Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="2" fill="#94A3B8">CLIENT</text>
+      <text x="902" y="129" font-family="'JetBrains Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#F1F5F9">React · Redux</text>
+    </g>
+  
+    <path d="M985 144V168" stroke="#38BDF8" stroke-opacity="0.6" stroke-dasharray="3 4"/>
+    <circle cx="985" cy="156" r="2.5" fill="#38BDF8"/>
+  
+    <g>
+      <rect x="860" y="168" width="250" height="58" rx="8" fill="#080F1E" fill-opacity="0.55" stroke="#38BDF8" stroke-opacity="0.45"/>
+      <circle cx="884" cy="197" r="4" fill="#38BDF8" filter="url(#bn-blur)"/>
+      <circle cx="884" cy="197" r="2.5" fill="#38BDF8"/>
+      <text x="902" y="193" font-family="'JetBrains Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="2" fill="#94A3B8">SERVER</text>
+      <text x="902" y="211" font-family="'JetBrains Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#F1F5F9">Node.js · Express</text>
+    </g>
+  
+    <path d="M985 226V250" stroke="#38BDF8" stroke-opacity="0.6" stroke-dasharray="3 4"/>
+    <circle cx="985" cy="238" r="2.5" fill="#38BDF8"/>
+  
+    <g>
+      <rect x="860" y="250" width="250" height="58" rx="8" fill="#080F1E" fill-opacity="0.55" stroke="#38BDF8" stroke-opacity="0.45"/>
+      <circle cx="884" cy="279" r="4" fill="#38BDF8" filter="url(#bn-blur)"/>
+      <circle cx="884" cy="279" r="2.5" fill="#38BDF8"/>
+      <text x="902" y="275" font-family="'JetBrains Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="2" fill="#94A3B8">DATA</text>
+      <text x="902" y="293" font-family="'JetBrains Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#F1F5F9">MongoDB · Mongoose</text>
+    </g>
+
+  <!-- dimension line -->
+  <g stroke="#94A3B8" stroke-opacity="0.7">
+    <path d="M828 86V308" marker-start="url(#bn-arrow)" marker-end="url(#bn-arrow)"/>
+    <path d="M820 86H836M820 308H836"/>
+  </g>
+  <text x="812" y="197" transform="rotate(-90 812 197)" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="3" fill="#94A3B8">FULL STACK</text>
+
+  <!-- text -->
+  <text x="72" y="92" font-family="'JetBrains Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="3" fill="#38BDF8">// GITHUB.COM/PRACASAP</text>
+  <text x="68" y="190" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="78" font-weight="700" letter-spacing="-1.5" fill="#F1F5F9">Prakash Sapkota</text>
+  <path d="M72 218H168" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/>
+  <path d="M180 218H700" stroke="#94A3B8" stroke-opacity="0.35" stroke-dasharray="2 6"/>
+  <text x="72" y="270" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="30" font-weight="500" fill="#F1F5F9">Software Developer<tspan fill="#38BDF8" dx="10">|</tspan><tspan fill="#94A3B8" dx="10">Full-Stack Development</tspan></text>
+  <text x="72" y="328" font-family="'JetBrains Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="500" fill="#38BDF8">Design. Develop. Build.</text>
+
+  <text x="1166" y="378" text-anchor="end" font-family="'JetBrains Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="2" fill="#94A3B8" fill-opacity="0.7">DALLAS, TX</text>
+</svg>
