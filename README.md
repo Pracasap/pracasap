@@ -12,19 +12,20 @@
 
 ## About
 
-I'm a software developer based in Dallas, TX. I build web applications end to end: React on the front end, and Node.js, Express, and MongoDB behind it.
+I'm a developer in Dallas, TX. Most of my work is on the front end with React and JavaScript, and I've also built REST APIs with Node.js, Express, and MongoDB.
 
-I started with HTML, CSS, and JavaScript, then worked through Nucamp's bootcamp track covering Bootstrap, React, React Native, and Node.js, building a campsite app across all of those layers. Lately I've been branching out into C# and Unity, building a game with a team for a game design course.
+I learned through Nucamp's bootcamp track, building the same campsite app as a static Bootstrap site, a React app, a React Native app, and finally a Node/Express API. Most of the repositories here date from that period (2021–2022).
+
+<!-- TODO(Prakash): add one or two lines on what you're doing now (job, school, private work) and what roles you're open to. Only state what's true. -->
 
 ## Tech stack
 
 | Area | Tools |
 | :-- | :-- |
-| **Languages** | `JavaScript` `HTML` `CSS` `Sass` `Python` `C#` |
-| **Front end** | `React` `Redux` `React Router` `Bootstrap` `Reactstrap` `Tailwind CSS` |
-| **Back end** | `Node.js` `Express` `MongoDB` `Mongoose` `Passport` `JWT` `Django` |
-| **Mobile** | `React Native` `Expo` `React Navigation` |
-| **Tools** | `Git` `GitHub` `VS Code` `Unity` `Stripe API` |
+| **Front end** | `JavaScript` `React` `Redux` `React Router` `HTML` `CSS` `Sass` `Bootstrap` `Tailwind CSS` |
+| **Back end** | `Node.js` `Express` `MongoDB` `Mongoose` `Passport` `JWT` |
+| **Also used** | `React Native` `Expo` `Python` `Django` `C#` `Unity` |
+| **Tools** | `Git` `GitHub` `VS Code` |
 
 ## Featured projects
 
@@ -42,7 +43,7 @@ REST API for a campsite platform with routes for campsites, promotions, partners
 </td>
 <td width="50%" valign="top">
 
-**[Github-Finder](https://github.com/Pracasap/Github-Finder)** · [live demo](https://pracasap.github.io/Github-Finder/)<br>
+**[Github-Finder](https://github.com/Pracasap/Github-Finder)**<br>
 <em>Frontend · React</em>
 
 Search GitHub users and open a profile with its public repositories, using the GitHub REST API. State is managed with the Context API and `useReducer`, with routing through React Router.
@@ -75,17 +76,13 @@ Final team project for a game design course, built in Unity. The C# gameplay cod
 </tr>
 </table>
 
-Also worth a look: [Portfolio-react-native](https://github.com/Pracasap/Portfolio-react-native), a portfolio app built with React Native, Expo, Redux, and React Navigation, and [feedback-app](https://github.com/Pracasap/feedback-app), a React feedback tool using the Context API, Framer Motion, and a json-server mock API.
+## Recently
 
-## GitHub activity
+My most recent public project is [Zombie-Game](https://github.com/Pracasap/Zombie-Game) (2026), a Unity game built with a team for a game design course.
 
-<div align="center">
-<img src="assets/stats.svg" width="49%" alt="GitHub overview: public repositories, total contributions, and year joined">
-<img src="assets/languages.svg" width="49%" alt="Languages used across public repositories, by code size">
-<img src="assets/activity.svg" width="98.6%" alt="Contributions per year">
-</div>
+## Contact
 
-<p align="center"><sub>Generated from the GitHub API by a weekly workflow in this repository.</sub></p>
+The quickest way to reach me is [email](mailto:optimistic.prakash@gmail.com) or [LinkedIn](https://www.linkedin.com/in/prakashsapkota7/).
 
 <br>
 
