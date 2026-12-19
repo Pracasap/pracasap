@@ -20,12 +20,21 @@ I learned through Nucamp's bootcamp track, building the same campsite app as a s
 
 ## Tech stack
 
-| Area | Tools |
-| :-- | :-- |
-| **Front end** | `JavaScript` `React` `Redux` `React Router` `HTML` `CSS` `Sass` `Bootstrap` `Tailwind CSS` |
-| **Back end** | `Node.js` `Express` `MongoDB` `Mongoose` `Passport` `JWT` |
-| **Also used** | `React Native` `Expo` `Python` `Django` `C#` `Unity` |
-| **Tools** | `Git` `GitHub` `VS Code` |
+#### Front end
+
+<img src="assets/stack/javascript.svg" width="84" alt="JavaScript" title="JavaScript"> <img src="assets/stack/react.svg" width="84" alt="React" title="React"> <img src="assets/stack/redux.svg" width="84" alt="Redux" title="Redux"> <img src="assets/stack/reactrouter.svg" width="84" alt="React Router" title="React Router"> <img src="assets/stack/html5.svg" width="84" alt="HTML" title="HTML"> <img src="assets/stack/css3.svg" width="84" alt="CSS" title="CSS"> <img src="assets/stack/sass.svg" width="84" alt="Sass" title="Sass"> <img src="assets/stack/bootstrap.svg" width="84" alt="Bootstrap" title="Bootstrap"> <img src="assets/stack/tailwindcss.svg" width="84" alt="Tailwind CSS" title="Tailwind CSS">
+
+#### Back end
+
+<img src="assets/stack/nodedotjs.svg" width="84" alt="Node.js" title="Node.js"> <img src="assets/stack/express.svg" width="84" alt="Express" title="Express"> <img src="assets/stack/mongodb.svg" width="84" alt="MongoDB" title="MongoDB"> <img src="assets/stack/mongoose.svg" width="84" alt="Mongoose" title="Mongoose"> <img src="assets/stack/passport.svg" width="84" alt="Passport" title="Passport"> <img src="assets/stack/jsonwebtokens.svg" width="84" alt="JWT" title="JWT">
+
+#### Also used
+
+<img src="assets/stack/react-native.svg" width="84" alt="React Native" title="React Native"> <img src="assets/stack/expo.svg" width="84" alt="Expo" title="Expo"> <img src="assets/stack/python.svg" width="84" alt="Python" title="Python"> <img src="assets/stack/django.svg" width="84" alt="Django" title="Django"> <img src="assets/stack/csharp.svg" width="84" alt="C#" title="C#"> <img src="assets/stack/unity.svg" width="84" alt="Unity" title="Unity">
+
+#### Tools
+
+<img src="assets/stack/git.svg" width="84" alt="Git" title="Git"> <img src="assets/stack/github.svg" width="84" alt="GitHub" title="GitHub"> <img src="assets/stack/visualstudiocode.svg" width="84" alt="VS Code" title="VS Code">
 
 ## Featured projects
 
